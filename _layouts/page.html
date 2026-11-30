@@ -494,107 +494,18 @@
 <body class="page" itemscope itemtype="http://schema.org/WebPage">
   {% include chrome-frame.html %}
 
-  <!-- Theme toggle icon symbols (defined once, referenced via <use>) -->
-  <svg display="none" aria-hidden="true">
-    <symbol id="icon-sun" viewBox="0 0 24 24">
-      <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(0,12,12)" />
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(45,12,12)" />
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(90,12,12)" />
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(135,12,12)" />
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(180,12,12)" />
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(225,12,12)" />
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(270,12,12)" />
-        <line x1="12" y1="19.5" x2="12" y2="21.5" transform="rotate(315,12,12)" />
-      </g>
-      <circle fill="currentColor" cx="12" cy="12" r="4.5" />
-    </symbol>
-    <symbol id="icon-moon" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M15.1,14.9c-3-0.5-5.5-3-6-6C8.8,7.1,9.1,5.4,9.9,4c0.4-0.8-0.4-1.7-1.2-1.4C4.6,4,1.8,7.9,2,12.5c0.2,5.1,4.4,9.3,9.5,9.5c4.5,0.2,8.5-2.6,9.9-6.6c0.3-0.8-0.6-1.7-1.4-1.2C18.6,14.9,16.9,15.2,15.1,14.9z" />
-    </symbol>
-  </svg>
-
-  <!-- Liquid-glass SVG refraction filters (ported from Tahoe GlassFilterDefs).
-       The header's .glass-filter layer references #liquidGlassLens via
-       `filter: url(#liquidGlassLens)` — without these defs the glass falls
-       back to flat frosting with no liquid edge bend. -->
-  <svg aria-hidden="true" focusable="false" style="position: absolute; width: 0; height: 0; pointer-events: none;">
-    <!-- Soft displacement for large surfaces (modals/hero). -->
-    <filter id="liquidGlassDisplacement" x="0%" y="0%" width="100%" height="100%" filterUnits="objectBoundingBox">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="30" result="glassBlur" />
-      <feDisplacementMap in="SourceGraphic" in2="glassBlur" scale="30" xChannelSelector="A" yChannelSelector="A" />
-    </filter>
-    <!-- Stronger lens — wet/liquid edge bend that reads at compact sizes
-         (macOS Tahoe Liquid Glass). -->
-    <filter id="liquidGlassLens" x="0%" y="0%" width="100%" height="100%" filterUnits="objectBoundingBox">
-      <feComponentTransfer in="SourceAlpha" result="alpha">
-        <feFuncA type="identity" />
-      </feComponentTransfer>
-      <feGaussianBlur in="alpha" stdDeviation="50" result="lensBlur" />
-      <feDisplacementMap in="SourceGraphic" in2="lensBlur" scale="50" xChannelSelector="A" yChannelSelector="A" />
-    </filter>
-  </svg>
-
-  <div class="header-sticky-wrapper">
-    <div class="glass-filter" aria-hidden="true"></div>
-    <div class="glass-overlay" aria-hidden="true"></div>
-    <div class="glass-specular" aria-hidden="true"></div>
+  <header class="header-sticky-wrapper">
     <div class="header-container">
-
-      <!-- Row 1: oversized Penn logo (far left) · theme toggle (far right) -->
-      <div class="header-top">
-        <!-- Mobile avatar with expandable contact menu (mobile portrait only) -->
-        
-
-        <a class="header-logo" href="{{ site.url }}" aria-label="{{ site.owner.name }}">
-          <span class="site-wordmark">Mingtao Zhou</span>
-        </a>
-
-        <div class="header-actions">
-          <div class="header-social">
-            <a class="header-social__link" href="mailto:{{ site.owner.email }}" target="_blank" rel="noopener" aria-label="Email" title="Email"><i class="icon-mail" aria-hidden="true"></i></a>
-            <a class="header-social__link" href="https://github.com/{{ site.owner.github }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="icon-github" aria-hidden="true"></i></a>
-            <a class="header-social__link" href="{{ site.owner.scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
-          </div>
-          <!-- Dark mode toggle (desktop only; mobile uses the contact panel toggle) -->
-          <div class="theme-toggle-wrapper theme-toggle-wrapper--header">
-            <label class="switch">
-              <input class="switch__input" type="checkbox" role="switch" name="dark" aria-label="Toggle dark mode" />
-              <svg class="switch__icon" width="24px" height="24px" aria-hidden="true">
-                <use href="#icon-sun" />
-              </svg>
-              <svg class="switch__icon" width="24px" height="24px" aria-hidden="true">
-                <use href="#icon-moon" />
-              </svg>
-              <span class="switch__inner"></span>
-              <span class="switch__inner-icons">
-                <svg class="switch__icon" width="24px" height="24px" aria-hidden="true">
-                  <use href="#icon-sun" />
-                </svg>
-                <svg class="switch__icon" width="24px" height="24px" aria-hidden="true">
-                  <use href="#icon-moon" />
-                </svg>
-              </span>
-              <span class="switch__sr">Dark Mode</span>
-            </label>
-          </div>
-          
-        </div>
-      </div>
-
-      <!-- Row 2: primary navigation -->
-      <div class="header-bottom">
-        <nav class="header-nav" role="navigation" aria-label="Primary" itemscope itemtype="http://schema.org/SiteNavigationElement">
-          {% capture url %}{{ page.url | remove:'index.html' }}{% endcapture %}
-          {% for link in site.links %}
-          <a href="{{ site.url }}{{ link.url }}"{% if url == link.url %} class="is-current"{% endif %}>{{ link.title }}</a>
-          {% endfor %}
-        </nav>
-      </div>
-
+      <a class="header-logo" href="{{ site.url }}/#about" aria-label="Home">
+        <span class="site-wordmark">Mingtao Zhou</span>
+      </a>
+      <nav class="header-nav" role="navigation" aria-label="Primary" itemscope itemtype="http://schema.org/SiteNavigationElement">
+        {% for link in site.links %}
+        <a href="{{ site.url }}{{ link.url }}">{{ link.title }}</a>
+        {% endfor %}
+      </nav>
     </div>
-  </div>
-  <div class="header-spacer"></div>
+  </header>
 
   <!-- 其他内容保持不变 -->
   {% if page.image.feature %}<div class="image-wrap">
