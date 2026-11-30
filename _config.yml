@@ -7,13 +7,13 @@ permalink: /:categories/:title
 
 owner:
   name: Mingtao Zhou
-  bio: Lecturer in Finance · Changsha University of Science and Technology
+  bio: Assistant Professor of Finance · Changsha University of Science and Technology
   email: mtzhou.fin@outlook.com
   github: mingtaozhou
   scholar: https://scholar.google.com/citations?user=XneD1zwAAAAJ&hl=en
 
 links:
-  - title: About
+  - title: Home
     url: "#about"
   - title: Research Interests
     url: "#research-interests"
