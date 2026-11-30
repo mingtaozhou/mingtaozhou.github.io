@@ -14,8 +14,8 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
       <p class="home-position"><strong>Assistant Professor of Finance</strong><br>School of Economics and Management<br>Changsha University of Science and Technology</p>
       <div class="home-profile-links" aria-label="Academic profiles">
         <a class="profile-icon-link" href="https://scholar.google.com/citations?user=XneD1zwAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
-        <a class="profile-icon-link" href="https://orcid.org/0000-0003-0764-9606" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>
         <a class="profile-icon-link profile-ssrn-link" href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4820860" target="_blank" rel="noopener" aria-label="SSRN" title="SSRN"><i class="ai ai-ssrn" aria-hidden="true"></i></a>
+        <a class="profile-icon-link" href="https://orcid.org/0000-0003-0764-9606" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>
       </div>
     </div>
   </section>
@@ -31,43 +31,43 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
 
   <section class="home-section" id="publications">
     <h2>Publications</h2>
-    <p class="section-note">Published journal articles. Paper titles link directly to their DOI records; abstracts are available below each title.</p>
+
     
     <h3 class="publication-year">2026</h3>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1111/fima.70045" target="_blank" rel="noopener">Mean Reversions in the Debt-to-GDP Ratio and Predictability of Treasury Debt Returns and Surpluses</a></h3>
   <p class="paper-authors">with Deshui Yu and Li Chen</p>
-  <p class="paper-meta"><em>Financial Management, 2026</em></p>
+  <p class="paper-meta"><strong>Financial Management</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>The debt-to-GDP (DG) ratio should predict Treasury returns and primary surpluses according to the present-value identity, yet empirical evidence remains elusive. This paper resolves this puzzle by decomposing the DG ratio into a slow mean-reversion component and a local mean-reversion component. We show that the local mean reversion of the DG ratio delivers substantially improved out-of-sample forecasting gains of Treasury debt returns and surpluses, outperforming the original DG ratio, the historical average benchmark, and the adjusted ratios subject to structural breaks. In contrast, the slow mean-reversion component obscures predictive information by incorporating persistent, nonfundamental variation. Our findings are robust to alternative decomposition methods and DG ratio definitions (including nonmarketable debt). We develop a revised fiscal present-value model to rationalize the findings.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.intfin.2026.102331" target="_blank" rel="noopener">Do recession fears help predict stock market volatility? International evidence</a></h3>
   <p class="paper-authors">with Yong Ma, Shaofeng Zhang, and Xiaozhou Zhou</p>
-  <p class="paper-meta"><em>Journal of International Financial Markets, Institutions & Money, 2026</em></p>
+  <p class="paper-meta"><strong>Journal of International Financial Markets, Institutions & Money</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>We develop a direct measure of recession fears using global Google search activity (Recession Fear Index, RFI) and demonstrate its strong predictive power for stock market volatility across 11 industrialized countries, both in and out of sample. This predictability delivers sizable utility benefits to investors and survives after controlling for common economic uncertainty factors and fundamentals. A decomposition analysis shows that the information content of the RFI is concentrated in its globally shared component, U.S. search activity, and finance-related search domains. Moreover, our results suggest that RFI’s predictability primarily stems from its contemporaneous reflection of economic conditions and its spillover effects on investor sentiment.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1002/ijfe.70091" target="_blank" rel="noopener">Enhancing Market Predictability and Investment Decision-Making: Machine Learning Models for Predicting Stock Market Crashes in China</a></h3>
   <p class="paper-authors">with Yong Ma and He Ni</p>
-  <p class="paper-meta"><em>International Journal of Finance & Economics, 2026</em></p>
+  <p class="paper-meta"><strong>International Journal of Finance & Economics</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This study aims to enhance the predictive accuracy of China's stock market crashes and optimise the investment decision-making process by leveraging machine learning techniques and a diverse array of constructed aggregate factors. The empirical analysis validates the superior market-timing capabilities of machine learning tools, particularly the feedforward neural network, in comparison to the conventional logistic regression model. This advancement, in turn, translates into nontrivial economic benefits for mean–variance investors across various portfolio types, even after accounting for trading costs. Moreover, our findings illuminate that stocks with small capitalisations, traded on the Shenzhen Stock Exchange, and within aggressive industry sectors exhibit heightened sensitivity to market crashes. Additionally, we identify substantial supplementary effects of aggregate market-level characteristics in conjunction with well-established macro factors. Notably, momentum, valuation and liquidity emerge as the most influential market-level feature groups in predicting market crashes.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.irfa.2025.104789" target="_blank" rel="noopener">Trade policy uncertainty and stock returns: A tale of two periods</a></h3>
   <p class="paper-authors">with Deshui Yu and Jiachen Tang</p>
-  <p class="paper-meta"><em>International Review of Financial Analysis, 2026</em></p>
+  <p class="paper-meta"><strong>International Review of Financial Analysis</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This paper presents novel evidence that trade policy uncertainty (TPU) is a statistically and economically significant predictor of U.S. stock market returns in- and out-of-sample, and it provides incremental forecasting power beyond a host of traditional predictors and alternative uncertainty measures. The ability of TPU to predict market returns is contingent on its own state. Higher TPU is followed by higher subsequent returns only when TPU is high. Through a present-value decomposition, we attribute this predictability to TPU’s ability to anticipate future cash flows rather than discount rates. We further identify behavioral effects: higher TPU precedes lower investor sentiment and lower disagreement, and subsequent upward correction following underpricing contributes to higher stock returns. Importantly, both fundamental and behavioral channels operate exclusively during the high-TPU regimes, explaining the observed asymmetric predictability.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.irfa.2026.105310" target="_blank" rel="noopener">Fiscal uncertainty and time-varying expected market returns</a></h3>
   <p class="paper-authors">with Deshui Yu, Jiefeng Xiao, and Weilun Zhou</p>
-  <p class="paper-meta"><em>International Review of Financial Analysis, 2026</em></p>
+  <p class="paper-meta"><strong>International Review of Financial Analysis</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This study examines the predictive ability of fiscal policy uncertainty (FPU) for stock market excess returns. We show that FPU is a strong positive predictor of returns both in-sample and out-of-sample, outperforming a range of leading financial and macroeconomic predictors as well as alternative uncertainty measures. Its forecasting power is highly asymmetric: it is concentrated almost exclusively in high-FPU periods, while being negligible during low-FPU periods. This asymmetry translates into substantial economic gains for investors, with sizable improvements in certainty-equivalent returns and Sharpe ratios occurring only in high-FPU states. Return decomposition within a present-value framework shows that FPU’s predictive power stems from both cash-flow and discount-rate channels. Further analysis indicates that FPU shocks are closely associated with future economic conditions, shifts in systematic risk, and investor behavior, thereby providing an economic foundation for its predictive power.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.econmod.2026.107800" target="_blank" rel="noopener">Raising the bar in commodity price forecasting: Evidence from iterated forecast combinations</a></h3>
   <p class="paper-authors">with Yong Ma and Tianyang Wang</p>
-  <p class="paper-meta"><em>Economic Modelling, 2026</em></p>
+  <p class="paper-meta"><strong>Economic Modelling</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>Forecasting commodity prices is important for investment and risk management, yet developing a unified framework that performs well across commodities remains challenging. Existing studies show that forecast combination methods can be effective in high-dimensional settings, but they focus on one-step combinations and provide limited guidance on balancing the resulting forecast against a stable benchmark. Building on this insight, we introduce an iterated combination framework that adaptively combines traditional forecast combinations with a naive no-change benchmark forecast, integrating macroeconomic, market-level, and technical signals. Using data on eight commodities from 1982 to 2023, we find that the iterated approach consistently outperforms benchmark forecasts, traditional combination methods, and advanced single-model techniques, and delivers meaningful economic gains for investors. We further provide evidence that its superior performance is linked to better capturing energy-market supply–demand dynamics. These findings have important implications for asset allocation and risk management in commodity markets.</p></details>
 </article>
 
@@ -75,25 +75,25 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.jempfin.2025.101642" target="_blank" rel="noopener">Option-implied idiosyncratic skewness and expected returns: Mind the long run</a></h3>
   <p class="paper-authors">with Deshui Yu and Difang Huang</p>
-  <p class="paper-meta"><em>Journal of Empirical Finance, 2025</em></p>
+  <p class="paper-meta"><strong>Journal of Empirical Finance</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This article examines the time-series predictive ability of the monthly option-implied idiosyncratic skewness (Skew) for the aggregate stock market. We find that Skew is a strong predictor of the U.S. equity premium using both in-sample and out-of-sample tests at forecast horizons up to 36 months over the period from January 1996 to December 2021. In comparison, Skew outperforms the previously used financial and macroeconomic variables. Furthermore, combining information in the transitional predictors with Skew can further improve the forecasting performance than using Skew alone. We provide two explanations for the documented predictability. First, Skew exhibits strong procyclical behavior and consistently declines ahead of economic downturns. Second, Skew acts as a forward-looking signal of investor sentiment and disagreement—positive shocks to Skew significantly increase both future investor sentiment and disagreement, with effects that persist over several horizons.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.intfin.2025.102135" target="_blank" rel="noopener">Climate risk and predictability of global stock market volatility</a></h3>
   <p class="paper-authors">with Yong Ma</p>
-  <p class="paper-meta"><em>Journal of International Financial Markets, Institutions & Money, 2025</em></p>
+  <p class="paper-meta"><strong>Journal of International Financial Markets, Institutions & Money</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This study examines the informative role of climate risk in improving the predictability of global stock market volatility. By aggregating four climate risk proxies of Faccini et al. (2023), relating to physical climate impacts and climate mitigation actions, we reveal that aggregate climate risk is a significantly positive predictor of stock volatility across 32 international markets. This predictability persists in out-of-sample tests and cannot be subsumed by relevant economic and financial uncertainty measures. However, the predictive power of aggregate climate risk exhibits noteworthy variations over time and across regions; it weakens when economic conditions deteriorate, whereas it strengthens following the Paris Agreement and in regions with advanced financial development, high energy intensity, and strong climate change readiness. Moreover, by dissecting the multiple facets of climate risk, we show that physical risks, especially natural disasters, have much stronger predictability than transition risks. These predictive insights offer valuable guidance for risk management, policy planning, and the adjustment of asset pricing models in response to the evolving global climate risk landscape.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.irfa.2025.104266" target="_blank" rel="noopener">Physical vs. Transition climate risks: Asymmetric effects on stock return predictability</a></h3>
   <p class="paper-authors">with Yong Ma</p>
-  <p class="paper-meta"><em>International Review of Financial Analysis, 2025</em></p>
+  <p class="paper-meta"><strong>International Review of Financial Analysis</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This paper examines the predictive role of two dominant climate risk categories – physical and transition risks – in forecasting U.S. equity market risk premiums. The results reveal a pronounced asymmetry: physical climate risk significantly and negatively predicts stock returns both in-sample and out-of-sample, whereas transition climate risk demonstrates insignificant forecasting ability. This superior performance of physical risk delivers greater economic gains to investors and remains robust even after controlling for widely used economic predictors. However, its predictability is state-dependent, weakening during economic disruptions and strengthening following the COP21 Agreement. Further analysis shows that the cash flow and sentiment channels potentially drive the strong predictability of physical risk. Overall, our findings underscore the importance of incorporating physical climate risk into equity return forecasting models, offering actionable insights for financial decision-making processes.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.najef.2024.102256" target="_blank" rel="noopener">Twitter-based market uncertainty and global stock volatility predictability</a></h3>
   <p class="paper-authors">with Yong Ma and Shuaibing Li</p>
-  <p class="paper-meta"><em>The North American Journal of Economics and Finance, 2025</em></p>
+  <p class="paper-meta"><strong>The North American Journal of Economics and Finance</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This study integrates Twitter-based market uncertainty (TMU) into the predictive framework of daily volatility in twenty international equity markets. The study reveals that TMU has a strong predictive ability for stock volatility from both in- and out-of-sample perspectives. Interestingly, despite Twitter being inaccessible in China, the interconnectedness of global financial markets allows it to indirectly impact China’s stock market volatility. The research also highlights that TMU plays a particularly significant role in forecasting stock market volatility during turbulent periods, such as the COVID-19 epidemic. Furthermore, integrating TMU into the volatility prediction framework leads to an improvement in economic value. These findings are essential for policymakers to develop effective market-stabilizing policies and for investors to enhance the management of their investment portfolios.</p></details>
 </article>
 
@@ -101,13 +101,13 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.jcomm.2024.100423" target="_blank" rel="noopener">Weathering market swings: Does climate risk matter for agricultural commodity price predictability?</a></h3>
   <p class="paper-authors">with Yong Ma and Shuaibing Li</p>
-  <p class="paper-meta"><em>Journal of Commodity Markets, 2024</em></p>
+  <p class="paper-meta"><strong>Journal of Commodity Markets</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>The challenges posed by climate change on the agricultural market have become a pressing concern. An accurate reading of future agricultural commodity prices can be an invaluable planning instrument for diverse interested parties. Here, we explore asset pricing implications of climate risk for the agricultural commodity market from January 2005 to December 2021. Through introducing a composite climate risk index based on the four individual climate risk measures of Faccini et al. (2023), our findings provide valuable insights into the time-series predictability of aggregate climate risk on future agricultural commodity returns, both in- and out-of-sample. This powerful predictability conveys substantial economic benefits to mean–variance investors and cannot be subsumed by conventional economic predictor variables. The evidence further suggests that physical risk, especially global warming, exhibits much stronger return predictability than transition risk. Moreover, we emphasize the pivotal role of climate risk in shaping supply dynamics and capturing investor attention, thereby serving as potential drivers of return predictability. Overall, these predictive insights hold important implications for risk management, investment strategies, and policy formulation in the agricultural commodity market.</p></details>
 </article>
 <article class="academic-paper">
   <h3><a class="paper-title-link" href="https://doi.org/10.1016/j.iref.2024.103723" target="_blank" rel="noopener">Forecasting crude oil prices: Does global financial uncertainty matter?</a></h3>
   <p class="paper-authors">with Yong Ma and Shuaibing Li</p>
-  <p class="paper-meta"><em>International Review of Economics & Finance, 2024</em></p>
+  <p class="paper-meta"><strong>International Review of Economics & Finance</strong></p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>In this paper, we introduce an informative uncertainty measure, global financial uncertainty (GFU), for the prediction of crude oil price returns. We find that GFU exhibits significant and remarkable forecasting power for crude oil price returns both in- and out-of-sample with monthly R² of 13.63% and 11.32%, respectively. This predictive power outperforms and complements those of popular economic variables and uncertainty measures. Further analysis shows that a mean–variance investor can obtain considerable economic gains based on the return forecasts of GFU. By dissecting the GFU’s predictability, we observe that the strong forecasting efficacy of GFU for crude oil price returns may stem from its notable power during high-risk conditions and its significant effects on oil demand dynamics.</p></details>
 </article>
   </section>
