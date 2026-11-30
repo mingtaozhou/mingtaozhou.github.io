@@ -1,33 +1,9 @@
-<img src="{{ site.url }}/images/{{ site.owner.avatar }}" class="bio-photo" alt="{{ site.owner.name }} bio photo" width="100" height="100"></a>
-
-<!-- <h4>{{ site.owner.name }}</h4> -->
-
-<p>{{ site.owner.bio }}</p>
-
-{% if site.owner.email %}<p style="text-indent:0;margin-top:1.5em;"><a href="mailto:{{ site.owner.email }}" target="_blank"><i class="icon-mail"></i> Email</a></p>{% endif %}
-
-{% if site.owner.cv %}<p style="text-indent:0;"><a href="{{ site.owner.cv }}"><img src="{{ site.url }}/images/logo/icons8-cv-100.png" width="16.5" height="16.5"></i> My CV</a></p>{% endif %}
-
-{% if site.owner.twitter %}<p style="text-indent:0;"><a href="https://twitter.com/{{ site.owner.twitter }}"><i class="icon-twitter"></i> Twitter</a></p>{% endif %}
-
-{% if site.owner.facebook %}<p style="text-indent:0;"><a href="https://facebook.com/{{ site.owner.facebook }}"><i class="icon-facebook"></i> Facebook</a></p>{% endif %}
-
-{% if site.owner.google_plus %}<p style="text-indent:0;"><a href="{{ site.owner.google_plus }}"><i class="icon-google-plus"></i> Google+</a></p>{% endif %}
-
-{% if site.owner.linkedin %}<p style="text-indent:0;"><a href="https://linkedin.com/in/{{ site.owner.linkedin }}"><i class="icon-linkedin"></i> LinkedIn</a></p>{% endif %}
-
-{% if site.owner.instagram %}<p style="text-indent:0;"><a href="https://instagram.com/{{ site.owner.instagram }}"><i class="icon-instagram"></i> Instagram</a></p>{% endif %}
-
-{% if site.owner.github %}<p style="text-indent:0;"><a href="https://github.com/{{ site.owner.github }}"><i class="icon-github"></i> Github</a></p>{% endif %}
-
-{% if site.owner.lastfm %}<p style="text-indent:0;"><a href="https://lastfm.com/{{ site.owner.lastfm }}"><i class="icon-lastfm"></i> Last.fm</a></p>{% endif %}
-
-{% if site.owner.tumblr %}<p style="text-indent:0;"><a href="https://{{ site.owner.tumblr }}.tumblr.com"><i class="icon-tumblr"></i> Tumblr</a></p>{% endif %}
-
-{% if site.owner.scholar%}<p style="text-indent:0;"><a href="{{ site.owner.scholar}}"><i class="ai ai-google-scholar-square"></i> Google Scholar</a></p>{% endif %}
-
-{% if site.owner.researchgate %}<p style="text-indent:0;"><a href="{{ site.owner.researchgate}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px;" aria-hidden="true"><path d="M19.586 0c-1.654 0-2.997 1.343-2.997 2.997v1.006c0 1.654 1.343 2.997 2.997 2.997h1.006c1.654 0 2.997-1.343 2.997-2.997V2.997C23.589 1.343 22.246 0 20.592 0h-1.006zM4.297 7.2c-.876 0-1.727.178-2.456.497A4.634 4.634 0 0 0 0 9.425v5.15c0 .876.178 1.727.497 2.456a4.634 4.634 0 0 0 1.728 1.728c.73.319 1.58.497 2.456.497h.15c.295 0 .564-.12.759-.314a1.073 1.073 0 0 0 .314-.76V9.426c0-.295-.12-.564-.314-.759a1.073 1.073 0 0 0-.76-.314h-.534a.534.534 0 0 0-.534.534v.534c0 .295.24.534.534.534h.534v8.302a3.56 3.56 0 0 1-1.334-.497 3.56 3.56 0 0 1-1.3-1.3A3.56 3.56 0 0 1 1.073 14.575V9.425c0-.659.178-1.3.497-1.884a3.56 3.56 0 0 1 1.3-1.3 3.56 3.56 0 0 1 1.884-.497h15.84c.295 0 .564.12.759.314.195.196.314.464.314.76v8.757c0 .659-.178 1.3-.497 1.884a3.56 3.56 0 0 1-1.3 1.3 3.56 3.56 0 0 1-1.884.497H12v1.073h6.986c.876 0 1.727-.178 2.456-.497a4.634 4.634 0 0 0 1.728-1.728c.319-.73.497-1.58.497-2.456V8.818c0-.295-.12-.564-.314-.76a1.073 1.073 0 0 0-.76-.314H4.298z"/></svg> ResearchGate</a></p>{% endif %}
-
-{% if site.owner.zhihu %}<p style="text-indent:0;"><a href="{{ site.owner.zhihu }}"><img src="{{ site.url }}/images/logo/icons8-zhihu-96.png" width="15.8" height="15.8"></i> Zhihu</a></p>{% endif %}
-
-{% if site.owner.bilibili %}<p style="text-indent:0;"><a href="https://space.bilibili.com/{{ site.owner.bilibili }}"><img src="{{ site.url }}/images/logo/icons8-retro-tv-100.png" width="15" height="15"></i> Bilibili</a></p>{% endif %}
+<div class="author-profile">
+  <h3>{{ site.owner.name }}</h3>
+  <p>{{ site.owner.bio }}</p>
+  <p class="author-links">
+    <a href="mailto:{{ site.owner.email }}">Email</a> ·
+    <a href="{{ site.owner.scholar }}" target="_blank" rel="noopener">Google Scholar</a> ·
+    <a href="https://github.com/{{ site.owner.github }}" target="_blank" rel="noopener">GitHub</a>
+  </p>
+</div>
