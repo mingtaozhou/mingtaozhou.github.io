@@ -118,14 +118,35 @@
     gap: 16px;
   }
 
-.site-wordmark { font-family: "EB Garamond", Georgia, serif; font-size: 38px; font-weight: 600; letter-spacing: -0.02em; color: #17365d; }
-  :root[data-theme="dark"] .site-wordmark { color: #f2f4f8; }
   .header-logo {
     display: inline-flex;
     align-items: center;
     flex-shrink: 0;
     border: 0;
     text-decoration: none;
+  }
+  .header-university-lockup {
+    position: relative;
+    display: block;
+    width: min(280px, 62vw);
+    aspect-ratio: 80 / 19;
+    overflow: hidden;
+  }
+  .header-university-lockup img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 131.25%;
+    max-width: none;
+    height: auto;
+    transform: translate(-50%, -50%);
+  }
+  .footer-content {
+    text-align: center;
+  }
+  .footer-wrap .footer-content p {
+    margin: 0;
+    color: #68717d;
   }
   .logo {
     width: auto;
@@ -298,13 +319,9 @@
     }
   }
 
-  /* Mobile portrait: pin the Penn logo to the far right */
   @media (max-width: 480px) and (orientation: portrait) {
     .header-actions {
       display: none;
-    }
-    .header-logo {
-      margin-left: auto;
     }
   }
 
@@ -497,7 +514,9 @@
   <header class="header-sticky-wrapper">
     <div class="header-container">
       <a class="header-logo" href="{{ site.url }}/#about" aria-label="Home">
-        <span class="site-wordmark">Mingtao Zhou</span>
+        <span class="header-university-lockup">
+          <img src="{{ '/images/logo/csust.jpg' | relative_url }}" width="1050" height="758" alt="Changsha University of Science and Technology">
+        </span>
       </a>
       <nav class="header-nav" role="navigation" aria-label="Primary" itemscope itemtype="http://schema.org/SiteNavigationElement">
         {% for link in site.links %}
