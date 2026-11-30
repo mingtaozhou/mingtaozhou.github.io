@@ -5318,7 +5318,7 @@ html, body, body.page { background: #fff !important; color: #30343b; }
 .header-sticky-wrapper > .glass-overlay,
 .header-sticky-wrapper > .glass-specular { display: none !important; }
 .header-container {
-  max-width: 1480px; margin: 0 auto; padding: 20px 48px !important;
+  max-width: 1480px; margin: 0 auto; padding: 20px 48px 20px 64px !important;
   display: flex !important; flex-direction: row !important; align-items: center;
   justify-content: space-between; gap: 28px; background: #fff !important;
 }
