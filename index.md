@@ -15,7 +15,7 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
       <div class="home-profile-links" aria-label="Academic profiles">
         <a class="profile-icon-link" href="https://scholar.google.com/citations?user=XneD1zwAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
         <a class="profile-icon-link" href="https://orcid.org/0000-0003-0764-9606" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>
-        <a class="profile-icon-link profile-ssrn-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4962406" target="_blank" rel="noopener" aria-label="SSRN" title="SSRN"><span class="ssrn-mark" aria-hidden="true">SSRN</span></a>
+        <a class="profile-icon-link profile-ssrn-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4962406" target="_blank" rel="noopener" aria-label="SSRN" title="SSRN"><i class="ai ai-ssrn" aria-hidden="true"></i></a>
       </div>
     </div>
   </section>
