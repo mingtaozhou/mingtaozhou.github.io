@@ -6,9 +6,7 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
 
 <div class="academic-home" id="top">
   <section class="home-hero" id="about">
-    <div class="home-portrait-wrap">
-      <img class="home-portrait" src="/images/profile.jpg?v=c3ca515" alt="Portrait of Mingtao Zhou">
-    </div>
+    <img class="home-portrait" src="/images/profile.jpg?v=c3ca515" width="2710" height="3984" fetchpriority="high" alt="Portrait of Mingtao Zhou">
     <div class="home-intro">
       <h1>Mingtao Zhou</h1>
       <p class="home-position"><strong>Assistant Professor of Finance</strong><br>School of Economics and Management<br>Changsha University of Science and Technology</p>
