@@ -5420,7 +5420,7 @@ body { font-size: 17px; }
 .academic-paper h3 { font-size: 1.24rem !important; line-height: 1.55 !important; }
 .paper-authors { font-size: 1.02rem !important; line-height: 1.65 !important; }
 .paper-meta { font-size: 1.04rem !important; line-height: 1.55 !important; }
-.paper-meta strong { color: #263f5c; font-weight: 700; }
+.paper-meta strong { color: #2b666b; font-weight: 700; }
 .abstract-toggle summary { font-size: 1rem !important; }
 .abstract-toggle p { font-size: 1.02rem !important; line-height: 1.82 !important; }
 .section-note { font-size: 1rem !important; }
