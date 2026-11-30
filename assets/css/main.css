@@ -5123,3 +5123,15 @@ hr {
     transform: none;
   }
 }
+
+
+/* --- Justified prose on content pages --- */
+.article-wrap p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Keep the compact name/affiliation block naturally left-aligned. */
+.article-wrap p.profile-affiliation {
+  text-align: left;
+}
