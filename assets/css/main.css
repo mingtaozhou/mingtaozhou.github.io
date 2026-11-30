@@ -5393,3 +5393,31 @@ html, body, body.page { background: #fff !important; color: #30343b; }
 .paper-title-link { color: inherit !important; text-decoration: none; }
 .paper-title-link:hover { color: #315f8c !important; text-decoration: underline; text-underline-offset: 3px; }
 .academic-paper h3 { margin-bottom: .45rem; }
+
+
+/* Readability pass: increase typography across the academic homepage */
+body { font-size: 17px; }
+.header-nav a { font-size: 14px !important; }
+.home-position { font-size: 1.18rem !important; line-height: 1.9 !important; }
+.home-section h2 { font-size: clamp(1.8rem, 3vw, 2.25rem) !important; }
+.publication-year { font-size: 1.9rem !important; margin-top: 2.35rem !important; }
+.academic-paper h3 { font-size: 1.24rem !important; line-height: 1.55 !important; }
+.paper-authors { font-size: 1.02rem !important; line-height: 1.65 !important; }
+.paper-meta { font-size: 1.04rem !important; line-height: 1.55 !important; }
+.paper-meta strong { color: #263f5c; font-weight: 700; }
+.abstract-toggle summary { font-size: 1rem !important; }
+.abstract-toggle p { font-size: 1.02rem !important; line-height: 1.82 !important; }
+.section-note { font-size: 1rem !important; }
+.interest-list span { font-size: 1.02rem !important; }
+.contact-section p { font-size: 1.02rem; }
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .header-nav a { font-size: 11px !important; }
+  .home-position { font-size: 1rem !important; }
+  .home-section h2 { font-size: 1.65rem !important; }
+  .publication-year { font-size: 1.7rem !important; }
+  .academic-paper h3 { font-size: 1.12rem !important; }
+  .paper-authors, .paper-meta { font-size: .96rem !important; }
+  .abstract-toggle summary { font-size: .96rem !important; }
+  .abstract-toggle p { font-size: .96rem !important; line-height: 1.75 !important; }
+}
