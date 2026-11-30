@@ -5209,15 +5209,32 @@ hr {
   color: #17365d;
   font-size: clamp(1.55rem, 2.8vw, 2rem);
 }
-.interest-list { display: flex; flex-wrap: wrap; gap: .65rem; }
+.interest-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .85rem;
+  margin-bottom: 1.2rem;
+}
 .interest-list span {
-  display: inline-block;
-  padding: .48rem .82rem;
-  border: 1px solid rgba(23,54,93,.18);
-  border-radius: 999px;
-  background: rgba(255,255,255,.68);
+  display: grid;
+  align-content: start;
+  gap: .7rem;
+  padding: 1rem 1.15rem 1.1rem;
+  border: 1px solid #dfe8f2;
+  border-radius: 10px;
+  background: #f5f8fc;
   color: #17365d;
-  font-size: .94rem;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: clamp(1.23rem, 2vw, 1.48rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.interest-list span::before {
+  content: "";
+  width: 1.4rem;
+  height: 2px;
+  border-radius: 2px;
+  background: #6586a9;
 }
 .section-note { color: #666b75; font-size: .92rem; margin: 0 0 1.25rem; }
 .academic-paper {
@@ -5408,7 +5425,6 @@ body { font-size: 17px; }
 .abstract-toggle summary { font-size: 1rem !important; }
 .abstract-toggle p { font-size: 1.02rem !important; line-height: 1.82 !important; }
 .section-note { font-size: 1rem !important; }
-.interest-list span { font-size: 1.02rem !important; }
 .contact-section p { font-size: 1.02rem; }
 @media (max-width: 700px) {
   body { font-size: 16px; }
