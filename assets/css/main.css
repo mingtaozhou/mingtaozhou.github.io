@@ -5341,6 +5341,7 @@ html, body, body.page { background: #fff !important; color: #30343b; }
 .header-spacer { display: none !important; }
 #main { margin-top: 1.2rem !important; }
 #main article { float: none; width: 100%; max-width: none; margin: 0 auto 2rem; }
+#main > article { padding-inline: 0; }
 .article-wrap {
   margin: 0 auto 3rem !important;
   padding: var(--academic-page-inset) !important;
@@ -5365,7 +5366,7 @@ html, body, body.page { background: #fff !important; color: #30343b; }
 }
 .home-section { border-color: #e8eaed !important; }
 .home-section h2 { color: #17365d !important; }
-.academic-paper { background: #fff !important; border-color: #e5e8ec !important; box-shadow: none !important; }
+.academic-paper { box-sizing: border-box; background: #fff !important; border-color: #e5e8ec !important; box-shadow: none !important; }
 .academic-paper h3 { color: #243f5c !important; }
 .paper-authors { color: #505a66; font-style: italic; }
 .section-note, .paper-meta { color: #68717d !important; }
