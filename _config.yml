@@ -1,45 +1,24 @@
-title: Siming Deng
-# Comment out url when working locally to resolve base urls correctly
-url: https://larrysimingdeng.github.io
-
-# Keep this hostname separate from url so forks do not inherit live tracking.
-# When reusing this site, change BOTH values to your own GoatCounter site/domain.
-goatcounter:
-  endpoint: https://larrysimingdeng-clean.goatcounter.com/count
-  hostname: larrysimingdeng.github.io
-
-# Default social-share preview image (Open Graph / Twitter card). Lives in /images/.
-og_image: og-cover.jpg
-
-# Owner/author information
-owner:
-  name: Siming Deng
-  avatar: avatar.jpg
-  email: siming_deng_stat@163.com
-  github: LarrySimingDeng
-  linkedin: larry-deng-317b92360
-  scholar: https://scholar.google.com/citations?hl=en&user=aKyLtgsAAAAJ
-  researchgate: https://www.researchgate.net/profile/Siming-Deng-3
-
-# https://search.google.com/search-console/ownership
-google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
-
-# Links to include in top navigation
-links:
-  - title: About Me
-    url: /
-  - title: Publications
-    url: /publications/
-  - title: Beyond Research
-    url: /hobbies/
-
-# http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-timezone: China/Beijing
+title: Mingtao Zhou
+url: https://mingtaozhou.github.io
+timezone: Asia/Shanghai
 future: true
 highlighter: rouge
-
-# https://github.com/mojombo/jekyll/wiki/Permalinks
 permalink: /:categories/:title
+
+owner:
+  name: Mingtao Zhou
+  bio: Lecturer in Finance · Changsha University of Science and Technology
+  email: mtzhou.fin@outlook.com
+  github: mingtaozhou
+  scholar: https://scholar.google.com/citations?user=XneD1zwAAAAJ&hl=en
+
+links:
+  - title: About
+    url: /
+  - title: Research
+    url: /research/
+  - title: Publications
+    url: /publications/
 
 kramdown:
   auto_ids: true
