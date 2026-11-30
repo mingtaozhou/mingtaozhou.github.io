@@ -5377,3 +5377,19 @@ html, body, body.page { background: #fff !important; color: #30343b; }
   .home-profile-links { gap: 16px; margin-top: 16px; }
   .profile-icon-link .ai { font-size: 26px; }
 }
+
+
+/* Publication list grouped by year */
+.publication-year {
+  margin: 2.1rem 0 1rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid #dfe4ea;
+  color: #17365d;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 600;
+}
+.publication-year:first-of-type { margin-top: 1.25rem; }
+.paper-title-link { color: inherit !important; text-decoration: none; }
+.paper-title-link:hover { color: #315f8c !important; text-decoration: underline; text-underline-offset: 3px; }
+.academic-paper h3 { margin-bottom: .45rem; }
