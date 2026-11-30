@@ -7,10 +7,8 @@
 <head>
 {% include head.html %}
 
-<script src="https://cdn.counter.dev/script.js" data-id="4c8f7caa-2b55-46cd-a995-2c4633303773" data-utcoffset="8"></script>
+<!-- Analytics intentionally disabled until the site owner configures their own account. -->
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-T5N5JY1E21"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -127,6 +125,8 @@
     gap: 16px;
   }
 
+.site-wordmark { font-family: "EB Garamond", Georgia, serif; font-size: 38px; font-weight: 600; letter-spacing: -0.02em; color: #17365d; }
+  :root[data-theme="dark"] .site-wordmark { color: #f2f4f8; }
   .header-logo {
     display: inline-flex;
     align-items: center;
@@ -551,16 +551,10 @@
       <!-- Row 1: oversized Penn logo (far left) · theme toggle (far right) -->
       <div class="header-top">
         <!-- Mobile avatar with expandable contact menu (mobile portrait only) -->
-        <div class="mobile-avatar-wrapper">
-          <button class="mobile-avatar-btn" aria-label="Toggle contact info" aria-expanded="false">
-            <img src="{{ site.url }}/images/{{ site.owner.avatar }}"
-                 alt="{{ site.owner.name }}" class="mobile-avatar-img">
-          </button>
-        </div>
+        
 
         <a class="header-logo" href="{{ site.url }}" aria-label="{{ site.owner.name }}">
-          <img src="/images/penn-logo.png" class="logo logo--light" alt="University of Pennsylvania">
-          <img src="/images/penn-logo-reverse.png" class="logo logo--dark" alt="University of Pennsylvania">
+          <span class="site-wordmark">Mingtao Zhou</span>
         </a>
 
         <div class="header-actions">
@@ -569,7 +563,7 @@
             <a class="header-social__link" href="https://linkedin.com/in/{{ site.owner.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="icon-linkedin" aria-hidden="true"></i></a>
             <a class="header-social__link" href="https://github.com/{{ site.owner.github }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="icon-github" aria-hidden="true"></i></a>
             <a class="header-social__link" href="{{ site.owner.scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
-            <a class="header-social__link" href="{{ site.owner.researchgate }}" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate"><i class="ai ai-researchgate" aria-hidden="true"></i></a>
+            <a class="header-social__link" href="https://www.researchgate.net/" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate"><i class="ai ai-researchgate" aria-hidden="true"></i></a>
           </div>
           <!-- Dark mode toggle (desktop only; mobile uses the contact panel toggle) -->
           <div class="theme-toggle-wrapper theme-toggle-wrapper--header">
@@ -593,9 +587,7 @@
               <span class="switch__sr">Dark Mode</span>
             </label>
           </div>
-          <span class="header-avatar" title="{{ site.owner.name }}">
-            <img src="{{ site.url }}/images/{{ site.owner.avatar }}" alt="{{ site.owner.name }}">
-          </span>
+          
         </div>
       </div>
 
