@@ -14,11 +14,15 @@ owner:
 
 links:
   - title: About
-    url: /
-  - title: Research
-    url: /research/
+    url: "#about"
+  - title: Research Interests
+    url: "#research-interests"
   - title: Publications
-    url: /publications/
+    url: "#publications"
+  - title: Working Papers
+    url: "#working-papers"
+  - title: Contact
+    url: "#contact"
 
 kramdown:
   auto_ids: true
