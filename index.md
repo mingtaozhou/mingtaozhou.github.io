@@ -6,8 +6,7 @@ description: Mingtao Zhou is a Lecturer in Finance at the School of Economics an
 
 # Mingtao Zhou
 
-**Lecturer in Finance**  
-School of Economics and Management, Changsha University of Science and Technology
+<p class="profile-affiliation"><strong>Lecturer in Finance</strong><br />School of Economics and Management, Changsha University of Science and Technology</p>
 
 I am a finance researcher working at the intersection of **empirical asset pricing, financial risk management, and artificial intelligence**. My research studies return predictability, macro-financial uncertainty, liquidity, climate finance, and the use of machine learning and large language models in financial analysis and forecasting.
 
