@@ -1,11 +1,12 @@
 <meta charset="utf-8">
-<title>{% if page.title %}{{ page.title }} &#8211; {% endif %}{{ site.title }}</title>
+{% capture document_title %}{% if page.title and page.title != site.title %}{{ page.title }} – {% endif %}{{ site.title }}{% endcapture %}
+<title>{{ document_title | escape }}</title>
 {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
 {% if page.tags %}<meta name="keywords" content="{{ page.tags | join: ', ' }}">{% endif %}
 <!-- Twitter Card and Open Graph social-share meta -->
 {% if page.image.thumb %}{% assign social_image = page.image.thumb %}{% elsif site.og_image %}{% assign social_image = site.og_image %}{% else %}{% assign social_image = 'default-thumb.png' %}{% endif %}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{% if page.title %}{{ page.title }} &#8211; {% endif %}{{ site.title }}">
+<meta name="twitter:title" content="{{ document_title | escape }}">
 <meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% else %}{{ page.content | strip_html | strip_newlines | truncate: 120 }}{% endif %}">
 {% if site.owner.twitter %}<meta name="twitter:creator" content="@{{ site.owner.twitter }}">{% endif %}
 <meta name="twitter:image" content="{{ site.url }}/images/{{ social_image }}">
@@ -15,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{ site.title }}">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="{% if page.title %}{{ page.title }} &#8211; {% endif %}{{ site.title }}">
+<meta property="og:title" content="{{ document_title | escape }}">
 <meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}{{ page.content | strip_html | strip_newlines | truncate: 120 }}{% endif %}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:site_name" content="{{ site.title }}">
@@ -55,5 +56,5 @@
 <!-- Load Modernizr -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js" integrity="sha512-3n19xznO0ubPpSwYCRRBgHh63DrV+bdZfHK52b1esvId4GsfwStQNPJFjeQos2h3JwCmZl0/LgLxSKMAI55hgw==" crossorigin="anonymous"></script>
 
-<link rel="icon" type="image/png" href="{{ site.url }}/images/fav.png">
+<link rel="icon" type="image/jpeg" href="{{ '/images/logo/csust-emblem.jpg' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ site.url }}/images/fav.png">
