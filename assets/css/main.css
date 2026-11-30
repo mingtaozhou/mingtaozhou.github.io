@@ -5255,16 +5255,13 @@ hr {
 .paper-meta { margin: 0 0 .7rem; color: #666b75; font-size: .88rem; }
 .abstract-toggle { margin-top: .65rem; }
 .abstract-toggle summary {
-  display: inline-block;
+  display: list-item;
+  width: fit-content;
   color: #174a83;
   cursor: pointer;
   font-size: .9rem;
   font-weight: 700;
-  list-style: none;
 }
-.abstract-toggle summary::-webkit-details-marker { display: none; }
-.abstract-toggle summary::after { content: "  +"; font-weight: 700; }
-.abstract-toggle[open] summary::after { content: "  −"; }
 .abstract-toggle p {
   margin: .65rem 0 .1rem;
   color: #4b5059;
