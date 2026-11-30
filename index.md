@@ -114,9 +114,9 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
     <h2>Working Papers</h2>
     
 <article class="academic-paper">
-  <h3>Cyclical Valuation Uncertainty</h3>
+  <h3><a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7730286" target="_blank" rel="noopener">Cyclical Valuation Uncertainty</a></h3>
   <p class="paper-authors">with Deshui Yu and Li Chen</p>
-  <details class="abstract-toggle"><summary>Research Summary</summary><p>The abstract and a direct SSRN paper URL were not included in the information provided for this paper. They can be added once the public abstract or paper link is available.</p></details>
+  <details class="abstract-toggle"><summary>Research Summary</summary><p>The paper asks why the earnings–price ratio forecasts stock returns so poorly out of sample. It derives a local, second-order present-value relation that allows both the ratio’s mean and the conditional variance of its cyclical deviations to change over time. The authors call that variance cyclical valuation uncertainty. It delivers statistically significant gains in equity-premium forecasts over the historical mean and standard return predictors, and the forecasts generate economic gains for a mean–variance investor. The unadjusted earnings–price ratio forecasts returns only when cyclical valuation uncertainty is low. Further tests point mainly to changes in compensation for systematic risk as the source of predictability.</p></details>
 </article>
 
 <article class="academic-paper">
