@@ -148,6 +148,6 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
 
   <section class="home-section contact-section" id="contact">
     <h2>Contact</h2>
-    <p><a href="mailto:mtzhou.fin@outlook.com">mtzhou.fin@outlook.com</a></p>
+    <p>mtzhou.fin [at] csust.edu.cn</p>
   </section>
 </div>
