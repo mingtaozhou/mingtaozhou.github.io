@@ -121,25 +121,23 @@
   .header-logo {
     display: inline-flex;
     align-items: center;
+    gap: 10px;
     flex-shrink: 0;
     border: 0;
     text-decoration: none;
   }
-  .header-university-lockup {
-    position: relative;
+  .header-university-emblem {
     display: block;
-    width: min(280px, 62vw);
-    aspect-ratio: 80 / 19;
-    overflow: hidden;
+    width: auto;
+    height: clamp(44px, 7vw, 54px);
   }
-  .header-university-lockup img {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 131.25%;
-    max-width: none;
-    height: auto;
-    transform: translate(-50%, -50%);
+  .header-brand-name {
+    font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+    font-size: clamp(17px, 3.6vw, 23px);
+    font-weight: 600;
+    line-height: 1.2;
+    color: #20242a;
+    white-space: nowrap;
   }
   .footer-content {
     text-align: center;
@@ -513,10 +511,9 @@
 
   <header class="header-sticky-wrapper">
     <div class="header-container">
-      <a class="header-logo" href="{{ site.url }}/#about" aria-label="Home">
-        <span class="header-university-lockup">
-          <img src="{{ '/images/logo/csust.jpg' | relative_url }}" width="1050" height="758" alt="Changsha University of Science and Technology">
-        </span>
+      <a class="header-logo" href="{{ site.url }}/#about">
+        <img class="header-university-emblem" src="{{ '/images/logo/csust-emblem.jpg' | relative_url }}" width="224" height="217" alt="">
+        <span class="header-brand-name">Mingtao Zhou | CSUST</span>
       </a>
       <nav class="header-nav" role="navigation" aria-label="Primary" itemscope itemtype="http://schema.org/SiteNavigationElement">
         {% for link in site.links %}
