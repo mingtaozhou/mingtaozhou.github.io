@@ -7,7 +7,7 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
 <div class="academic-home" id="top">
   <section class="home-hero" id="about">
     <div class="home-portrait-wrap">
-      <img class="home-portrait" src="/images/profile.jpg" alt="Portrait of Mingtao Zhou">
+      <img class="home-portrait" src="/images/profile.jpg?v=c3ca515" alt="Portrait of Mingtao Zhou">
     </div>
     <div class="home-intro">
       <h1>Mingtao Zhou</h1>
