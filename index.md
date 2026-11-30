@@ -116,31 +116,31 @@ description: Academic homepage of Mingtao Zhou, Assistant Professor of Finance a
     <h2>Working Papers</h2>
     
 <article class="academic-paper">
-  <h3>1. Cyclical Valuation Uncertainty</h3>
-  <p class="paper-authors">with <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4529614" target="_blank" rel="noopener">Deshui Yu</a> and <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3734325" target="_blank" rel="noopener">Li Chen</a></p>
+  <h3>Cyclical Valuation Uncertainty</h3>
+  <p class="paper-authors">with Deshui Yu and Li Chen</p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>The abstract and a direct SSRN paper URL were not included in the information provided for this paper. They can be added once the public abstract or paper link is available.</p></details>
 </article>
 
 <article class="academic-paper">
-  <h3>2. <a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7465783" target="_blank" rel="noopener">Climate Attention and Treasury Bond Risk Premia</a></h3>
+  <h3><a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7465783" target="_blank" rel="noopener">Climate Attention and Treasury Bond Risk Premia</a></h3>
   <p class="paper-authors">with Deshui Yu, Jiachen Tang, and Luyang Li</p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>We examine whether public attention to global warming predicts U.S. Treasury bond excess returns. Using worldwide Google Trends data from 2004 to 2024, we construct a monthly global warming attention index (GWA). We show that GWA is a powerful predictor of Treasury bond risk premia both in-sample and out-of-sample, even after controlling for the yield curve, established bond return predictors, and a broad set of uncertainty measures. GWA-based forecasts also generate sizable utility gains for a mean-variance investor in asset allocation. Higher GWA appears to signal a weaker economic outlook and greater perceived risk, leading investors to expect lower policy rates and triggering a flight-to-safety response. These responses are directly reflected through downward revisions in expected future short rates.</p></details>
 </article>
 
 <article class="academic-paper">
-  <h3>3. <a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6980878" target="_blank" rel="noopener">War Risk and Time-Varying Return Predictability of the Dividend-Price Ratio</a></h3>
+  <h3><a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6980878" target="_blank" rel="noopener">War Risk and Time-Varying Return Predictability of the Dividend-Price Ratio</a></h3>
   <p class="paper-authors">with Deshui Yu and Jiefeng Xiao</p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This paper documents novel evidence that the ability of the dividend-price ratio (DP) to predict market excess returns is contingent on the level of war. We find that DP predicts future returns primarily in high-war periods, whereas this ratio holds no predictive power in low-war periods. This pattern holds across short and long horizons, survives both in-sample and out-of-sample tests, is supported by both statistical and economic metrics, and extends to other standard valuation ratios. To rationalize these findings, we develop a war-dependent present-value framework that links war regimes to DP persistence and return predictability via a mispricing correction channel. Our model shows that in high-war periods, mispricing corrects rapidly, and DP becomes less persistent and exhibits strong predictive power for stock returns. In low-war periods, mispricing persists and DP becomes more persistent, and its predictive power is substantially weaker.</p></details>
 </article>
 
 <article class="academic-paper">
-  <h3>4. <a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6799818" target="_blank" rel="noopener">Fluctuations in Government Debt and Realized Stock Return Volatility</a></h3>
+  <h3><a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6799818" target="_blank" rel="noopener">Fluctuations in Government Debt and Realized Stock Return Volatility</a></h3>
   <p class="paper-authors">with Deshui Yu, Yuezhang Jiang, and Ziyu Xing</p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This paper uses a flexible nonparametric one-sided kernel method to identify the permanent and transitory components of the government debt-to-output (DO) ratio, and investigates their implications for realized stock return volatility prediction. We find that the transitory component predicts market return volatility with both statistical and economic significance, across various forecast horizons, and both in-sample and out-of-sample. In stark contrast, the permanent component displays virtually no association with return volatility. We document that the DO ratio is strongly associated with economic fundamentals, like growth in GDP, investment or industrial production, consistent with the widely accepted business-cycle channel that drives time variation in expected return volatility. More importantly, the success of the channel is primarily attributable to the transitory component of the DO ratio, while the permanent component plays only a minor role.</p></details>
 </article>
 
 <article class="academic-paper">
-  <h3>5. <a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6735709" target="_blank" rel="noopener">War Discourse and Equity Return Predictability of Oil Price Uncertainty</a></h3>
+  <h3><a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6735709" target="_blank" rel="noopener">War Discourse and Equity Return Predictability of Oil Price Uncertainty</a></h3>
   <p class="paper-authors">with Luyang Li, Jiefeng Xiao, and Deshui Yu</p>
   <details class="abstract-toggle"><summary>Abstract</summary><p>This paper examines whether oil price uncertainty (OPU) forecasts aggregate stock excess returns. We document a war-dependent predictability pattern. OPU is a powerful predictor for aggregate returns both in- and out-of-sample when market attention to war risks is high, but it shows no predictive power when such attention is low. Using variance decomposition within the present-value framework, we show that OPU’s predictive power operates through both cash flow and discount rate channels, and both channels work in high-war periods only. We further find that OPU is significantly linked to firms’ fundamentals, including dividend growth, dividend payout, and operating earnings growth ratios, and higher-moment risks, including skewness and tail risk, only in high-war periods, which provides additional evidence for the observed war-dependent predictability.</p></details>
 </article>
