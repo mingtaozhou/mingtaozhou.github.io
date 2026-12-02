@@ -1,0 +1,32 @@
+name: Weekly paper review
+
+on:
+  schedule:
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check ORCID, Crossref, and SSRN
+        id: check
+        run: python3 scripts/check-paper-updates.py
+      - name: Save candidates for review
+        if: steps.check.outputs.has_changes == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: paper-review
+          path: paper-review.md
+          retention-days: 30
